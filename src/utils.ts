@@ -18,6 +18,13 @@ export const getSlideProperties = (editor: any) => {
   </style>
 </head>
 <body>
+<style>
+html, document, body {
+width: 200px;
+height: 200px;
+overflow: hidden; 
+}
+</style>
 <script>
   document.addEventListener('click', function(e){
     const target = e.target.closest('.go-slide');

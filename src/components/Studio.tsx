@@ -1,16 +1,16 @@
 import React, { useEffect, useRef, useState } from 'react';
 import StudioEditor from '@grapesjs/studio-sdk/react';
 import '@grapesjs/studio-sdk/dist/style.css';
+import { type MutableElement } from '../server/mutableElements.server';
 
 type Props = {
   onSave?: (editor: any) => void;
   projectData?: any;
+  mutableElements?: MutableElement[];
 };
 
-export const Studio = ({ onSave, projectData }: Props) => {
+export const Studio = ({ onSave, projectData, mutableElements }: Props) => {
   const editorRef = useRef<any>(null);
-  const counterRef = useRef(0);
-  const [loading, setLoading] = useState(false);
   const [saving, setSaving] = useState(false);
 
   const handleSave = async () => {
@@ -27,8 +27,6 @@ export const Studio = ({ onSave, projectData }: Props) => {
     };
   }, []);
 
-  if (loading) return <div>Loading...</div>;
-
   return (
     <div style={{ height: '100vh', display: 'flex', flexDirection: 'column' }}>
       <div style={{ padding: '8px', borderBottom: '1px solid #ddd' }}>
@@ -43,24 +41,29 @@ export const Studio = ({ onSave, projectData }: Props) => {
             // If using loadProjectData after mount (alternative):
             // if (initialData) editor.loadProjectData(initialData);
 
+            console.log('Mutable Elements: ', mutableElements);
+            for (const element of mutableElements ?? []) {
+              console.log('LOL: ', mutableElements);
+              editor.BlockManager.add(element.tagName, {
+                label: element.tagName.toUpperCase(),
+                content: `<${element.tagName}></${element.tagName}>`,
+              });
+            }
+
             editor.on('load', () => {
               const frame = editor.Canvas.getFrameEl();
               const doc = editor.Canvas.getDocument();
               const body = editor.Canvas.getBody();
-              const html = doc.documentElement;
 
-              html.style.height = '200px';
-              html.style.minHeight = '200px';
-              html.style.maxHeight = '200px';
-              html.style.overflow = 'hidden';
-
+              // Set canvas size
+              body.style.width = '200px';
               body.style.height = '200px';
-              body.style.minHeight = '200px';
-              body.style.maxHeight = '200px';
-              body.style.overflow = 'hidden';
               body.style.margin = '0 auto';
-              body.style.position = 'relative';
+              body.style.overflow = 'hidden';
 
+              // Optional: prevent body auto-expanding height
+              doc.documentElement.style.height = '200px';
+              frame.style.width = '200px';
               frame.style.height = '200px';
             });
 
@@ -101,8 +104,7 @@ export const Studio = ({ onSave, projectData }: Props) => {
                 pages: [
                   {
                     name: 'new Slide',
-                    component: `<h1>Hello World</h1
-`,
+                    component: `<h1>Hello World</h1>`,
                   },
                 ],
               },
