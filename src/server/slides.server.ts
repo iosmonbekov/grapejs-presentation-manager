@@ -78,4 +78,4 @@ class Server {
   }
 }
 
-export const server = new Server();
+export const slidesServer = new Server();

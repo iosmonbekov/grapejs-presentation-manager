@@ -1,0 +1,702 @@
+[
+  {
+    "id": "1764234772862",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#iucj"
+          ],
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#ie3y"
+          ],
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#ir5x"
+          ],
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#inoj"
+          ],
+          "wrapper": 1,
+          "style": {}
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "attributes": {
+                  "id": "inoj"
+                },
+                "components": [
+                  {
+                    "type": "heading",
+                    "attributes": {
+                      "id": "iucj"
+                    },
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "1"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "droppable": true,
+                    "classes": [
+                      "go-slide"
+                    ],
+                    "attributes": {
+                      "href": "#",
+                      "data-slide": "2",
+                      "id": "ir5x"
+                    },
+                    "components": [
+                      {
+                        "type": "text",
+                        "content": "Go to Slide",
+                        "attributes": {
+                          "id": "ie3y"
+                        },
+                        "components": [
+                          {
+                            "type": "textnode",
+                            "content": "Go to Slide 2"
+                          }
+                        ],
+                        "custom-name": "Text"
+                      }
+                    ]
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "00WIaMcMySsarAdi"
+            }
+          ],
+          "id": "YzaSKUHXfGN41yUo"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body id=\"inoj\"><h1 id=\"iucj\">1</h1><a href=\"#\" data-slide=\"2\" id=\"ir5x\" class=\"go-slide\"><div id=\"ie3y\">Go to Slide 2</div></a></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<style>\nhtml, document, body {\nwidth: 200px;\nheight: 200px;\noverflow: hidden; \n}\n</style>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body id=\"inoj\"><h1 id=\"iucj\">1</h1><a href=\"#\" data-slide=\"2\" id=\"ir5x\" class=\"go-slide\"><div id=\"ie3y\">Go to Slide 2</div></a></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764234797628",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#id4k"
+          ],
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#ilqj"
+          ],
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#i0mz"
+          ],
+          "style": {}
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "attributes": {
+                      "id": "id4k"
+                    },
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "2"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "link",
+                    "droppable": true,
+                    "classes": [
+                      "go-slide"
+                    ],
+                    "attributes": {
+                      "href": "#",
+                      "data-slide": "1",
+                      "id": "i0mz"
+                    },
+                    "components": [
+                      {
+                        "type": "text",
+                        "content": "Go to Slide",
+                        "attributes": {
+                          "id": "ilqj"
+                        },
+                        "components": [
+                          {
+                            "type": "textnode",
+                            "content": "Go to Slide 1"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "HxUtNnSHIbu1mDr2"
+            }
+          ],
+          "id": "8V8wB8OwiDSrM3jp"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1 id=\"id4k\">2</h1><a href=\"#\" data-slide=\"1\" id=\"i0mz\" class=\"go-slide\"><div id=\"ilqj\">Go to Slide 1</div></a></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<style>\nhtml, document, body {\nwidth: 200px;\nheight: 200px;\noverflow: hidden; \n}\n</style>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1 id=\"id4k\">2</h1><a href=\"#\" data-slide=\"1\" id=\"i0mz\" class=\"go-slide\"><div id=\"ilqj\">Go to Slide 1</div></a></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764234851245",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#i1ww"
+          ],
+          "wrapper": 1,
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#iy9g"
+          ],
+          "style": {
+            "padding": "10px"
+          }
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "attributes": {
+                  "id": "i1ww"
+                },
+                "components": [
+                  {
+                    "tagName": "c-header"
+                  },
+                  {
+                    "type": "text",
+                    "attributes": {
+                      "id": "iy9g"
+                    },
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "some text here "
+                      }
+                    ]
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "xLkqJooSY25E4SzQ"
+            }
+          ],
+          "id": "dqc4x81xx5xD0mXK"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body id=\"i1ww\"><c-header></c-header><div id=\"iy9g\">some text here </div></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}#iy9g{padding:10px;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}#iy9g{padding:10px;}\n  </style>\n</head>\n<body>\n<style>\nhtml, document, body {\nwidth: 200px;\nheight: 200px;\noverflow: hidden; \n}\n</style>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body id=\"i1ww\"><c-header></c-header><div id=\"iy9g\">some text here </div></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764234881314",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#ibfo"
+          ],
+          "style": {}
+        },
+        {
+          "selectors": [
+            "#iolk"
+          ],
+          "style": {}
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "tagName": "c-header",
+                    "attributes": {
+                      "id": "ibfo"
+                    }
+                  },
+                  {
+                    "type": "input",
+                    "void": true,
+                    "attributes": {
+                      "type": "text",
+                      "id": "iolk"
+                    }
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "AiSiXemD9UmSbjL8"
+            }
+          ],
+          "id": "YQvOpllsz9mjrn9c"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><c-header id=\"ibfo\"></c-header><input type=\"text\" id=\"iolk\"/></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<style>\nhtml, document, body {\nwidth: 200px;\nheight: 200px;\noverflow: hidden; \n}\n</style>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><c-header id=\"ibfo\"></c-header><input type=\"text\" id=\"iolk\"/></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764235148545",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "Hello World"
+                      }
+                    ]
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "8FhCnO7D8n60zhVc"
+            }
+          ],
+          "id": "B6oR0dVaY0HfryS5"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1>Hello World</h1></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<style>\nhtml, document, body {\nwidth: 200px;\nheight: 200px;\nmax-width: 200px;\nmax-height: 200px;\noverflow: hidden; \n}\n</style>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1>Hello World</h1></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764243388402",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#ib5c"
+          ],
+          "style": {
+            "display": "inline"
+          }
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "Hello World"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "inline-ref",
+                    "content": "word",
+                    "style": "",
+                    "attributes": {
+                      "id": "ib5c",
+                      "refId": "2"
+                    }
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "vWIdlSb73wO1gCOf"
+            }
+          ],
+          "id": "mzd104fIIqzHHEtD"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1>Hello World</h1><span id=\"ib5c\" refId=\"2\">word</span></body><script>var items = document.querySelectorAll('#ib5c');\n          for (var i = 0, len = items.length; i < len; i++) {\n            (function(){\nconst observer = new MutationObserver((mutations) => {\n                    mutations.forEach((mutation) => {\n                      if (mutation.type === \"attributes\") {\n                        const refId = this.getAttribute(\"refId\");\n                        if (refId) {\n                          this.innerHTML = this.innerHTML.replace(/<sup>.*<\\/sup>/, \"\");\n                          this.innerHTML += `<sup>${refId}</sup>`;\n                        }\n                      }\n                    });\n                  });\n                  observer.observe(this, {\n                    attributes: true,\n                    // listen for attribute changes\n                    attributeOldValue: true,\n                    // (optional) track old value\n                    attributeFilter: [\"class\", \"data-state\"]\n                    // (optional) specific attributes\n                  });\n}.bind(items[i]))();\n          }</script>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}#ib5c{display:inline;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}#ib5c{display:inline;}\n  </style>\n</head>\n<body>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1>Hello World</h1><span id=\"ib5c\" refId=\"2\">word</span></body><script>var items = document.querySelectorAll('#ib5c');\n          for (var i = 0, len = items.length; i < len; i++) {\n            (function(){\nconst observer = new MutationObserver((mutations) => {\n                    mutations.forEach((mutation) => {\n                      if (mutation.type === \"attributes\") {\n                        const refId = this.getAttribute(\"refId\");\n                        if (refId) {\n                          this.innerHTML = this.innerHTML.replace(/<sup>.*<\\/sup>/, \"\");\n                          this.innerHTML += `<sup>${refId}</sup>`;\n                        }\n                      }\n                    });\n                  });\n                  observer.observe(this, {\n                    attributes: true,\n                    // listen for attribute changes\n                    attributeOldValue: true,\n                    // (optional) track old value\n                    attributeFilter: [\"class\", \"data-state\"]\n                    // (optional) specific attributes\n                  });\n}.bind(items[i]))();\n          }</script>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764243443200",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#iznn"
+          ],
+          "style": {
+            "display": "inline"
+          }
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "Hello World"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "inline-ref",
+                    "content": "word",
+                    "style": "",
+                    "attributes": {
+                      "id": "iznn",
+                      "refId": "2"
+                    }
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "FjYOV1bLKkc1sNV0"
+            }
+          ],
+          "id": "qRflXK3OKbSw1o4L"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1>Hello World</h1><span id=\"iznn\" refId=\"2\">word</span></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}#iznn{display:inline;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}#iznn{display:inline;}\n  </style>\n</head>\n<body>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1>Hello World</h1><span id=\"iznn\" refId=\"2\">word</span></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764243524785",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#iwg5"
+          ],
+          "style": {}
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "Hello World"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text-with-sup",
+                    "attributes": {
+                      "id": "iwg5",
+                      "supId": "1"
+                    }
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "tvZXph7n7MeRYdgo"
+            }
+          ],
+          "id": "bmnK0jV6HpAnNM2D"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1>Hello World</h1><div id=\"iwg5\" supId=\"1\">Your text here</div></body><script>var items = document.querySelectorAll('#iwg5');\n          for (var i = 0, len = items.length; i < len; i++) {\n            (function(){\nconst supId = this.getAttribute(\"supId\");\n                  if (supId) {\n                    this.innerHTML = this.innerHTML.replace(/<sup>.*<\\/sup>/, \"\") + `<sup>${supId}</sup>`;\n                  }\n}.bind(items[i]))();\n          }</script>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1>Hello World</h1><div id=\"iwg5\" supId=\"1\">Your text here</div></body><script>var items = document.querySelectorAll('#iwg5');\n          for (var i = 0, len = items.length; i < len; i++) {\n            (function(){\nconst supId = this.getAttribute(\"supId\");\n                  if (supId) {\n                    this.innerHTML = this.innerHTML.replace(/<sup>.*<\\/sup>/, \"\") + `<sup>${supId}</sup>`;\n                  }\n}.bind(items[i]))();\n          }</script>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764244823328",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#i2cg"
+          ],
+          "style": {}
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "Hello World"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text-with-sup",
+                    "attributes": {
+                      "id": "i2cg",
+                      "supId": "4"
+                    }
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "zpIHqcwFMccKWaKl"
+            }
+          ],
+          "id": "KTf69yB5qzSnfCDw"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1>Hello World</h1><div id=\"i2cg\" supId=\"4\">Your text here</div></body>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1>Hello World</h1><div id=\"i2cg\" supId=\"4\">Your text here</div></body>\n</body>\n</html>\n"
+  },
+  {
+    "id": "1764244856680",
+    "data": {
+      "dataSources": [],
+      "assets": [],
+      "styles": [
+        {
+          "selectors": [
+            "#iynv"
+          ],
+          "style": {}
+        }
+      ],
+      "pages": [
+        {
+          "name": "new Slide",
+          "frames": [
+            {
+              "component": {
+                "type": "wrapper",
+                "components": [
+                  {
+                    "type": "heading",
+                    "components": [
+                      {
+                        "type": "textnode",
+                        "content": "Hello World"
+                      }
+                    ]
+                  },
+                  {
+                    "type": "text-with-sup",
+                    "attributes": {
+                      "id": "iynv",
+                      "supId": "2"
+                    }
+                  }
+                ],
+                "head": {
+                  "type": "head"
+                },
+                "docEl": {
+                  "tagName": "html"
+                }
+              },
+              "id": "nM58eCcQ8nDeYcLD"
+            }
+          ],
+          "id": "ofUdgI7OfkdbImBt"
+        }
+      ],
+      "symbols": [],
+      "custom": {
+        "projectType": "web",
+        "id": ""
+      }
+    },
+    "html": "<body><h1>Hello World</h1><div id=\"iynv\" supId=\"1\">Your text here</div></body><script>var items = document.querySelectorAll('#iynv');\n          for (var i = 0, len = items.length; i < len; i++) {\n            (function(){\nconst supId = this.getAttribute(\"supId\");\n                  if (supId) {\n                    this.innerHTML = this.innerHTML.replace(/<sup>.*<\\/sup>/, \"\") + `<sup>${supId}</sup>`;\n                  }\n}.bind(items[i]))();\n          }</script>",
+    "css": "* { box-sizing: border-box; } body {margin: 0;}",
+    "fullHtml": "\n<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"UTF-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <style>\n    * { box-sizing: border-box; } body {margin: 0;}\n  </style>\n</head>\n<body>\n<script>\n  document.addEventListener('click', function(e){\n    const target = e.target.closest('.go-slide');\n    if(target){\n      const slideId = target.getAttribute('data-slide');\n      // Send message to parent\n      window.parent.postMessage({ action: 'gotoSlide', slide: slideId }, '*');\n      e.preventDefault(); // prevent default link behavior\n    }\n  });\n</script>\n  <body><h1>Hello World</h1><div id=\"iynv\" supId=\"1\">Your text here</div></body><script>var items = document.querySelectorAll('#iynv');\n          for (var i = 0, len = items.length; i < len; i++) {\n            (function(){\nconst supId = this.getAttribute(\"supId\");\n                  if (supId) {\n                    this.innerHTML = this.innerHTML.replace(/<sup>.*<\\/sup>/, \"\") + `<sup>${supId}</sup>`;\n                  }\n}.bind(items[i]))();\n          }</script>\n</body>\n</html>\n"
+  }
+]

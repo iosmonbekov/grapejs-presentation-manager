@@ -1,4 +1,4 @@
-<!DOCTYPE html><!--[if IE]>  <html class="pdf24_ie"> <![endif]-->
+export const htmlContentOfPDF = `<!DOCTYPE html><!--[if IE]>  <html class="pdf24_ie"> <![endif]-->
 <html>
 	<head>
 		<meta charset="utf-8" />
@@ -338,4 +338,4 @@
 			</div>
 		</div>
 	</body>
-</html>
+</html>`;

@@ -11,9 +11,13 @@
   },
   "dependencies": {
     "@grapesjs/studio-sdk": "^1.0.56",
+    "@tailwindcss/vite": "^4.1.17",
     "classnames": "^2.5.1",
+    "html-to-image": "^1.11.13",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.6",
+    "tailwindcss": "^4.1.17"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.1",

@@ -1,4 +1,6 @@
-export const getSlideProperties = (editor: any) => {
+import type { Editor } from '@grapesjs/studio-sdk/dist/typeConfigs/gjsExtend.js';
+
+export const getSlideProperties = (editor: Editor) => {
   const data = editor.getProjectData();
 
   // Get HTML
@@ -18,13 +20,6 @@ export const getSlideProperties = (editor: any) => {
   </style>
 </head>
 <body>
-<style>
-html, document, body {
-width: 200px;
-height: 200px;
-overflow: hidden; 
-}
-</style>
 <script>
   document.addEventListener('click', function(e){
     const target = e.target.closest('.go-slide');
@@ -41,5 +36,5 @@ overflow: hidden;
 </html>
 `;
 
-  return { data, html, css, fullHtml };
+  return { data, html, css: css ?? '', fullHtml };
 };

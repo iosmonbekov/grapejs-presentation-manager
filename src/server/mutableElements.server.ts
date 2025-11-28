@@ -1,6 +1,6 @@
 export type MutableElement = {
   tagName: string; // unique
-  data: any;
+  data: any; // analog of jsonContent
   html: string;
   css: string;
 };
@@ -45,7 +45,7 @@ class MutableElementsServer {
   }
 
   updatePreviewIframeWithinPage = () => {
-    const iframes = document.querySelectorAll('.slide-preview iframe');
+    const iframes = document.querySelectorAll('.slide-preview iframe'); // backend 
     const mutableElements = this.getMutableElements();
 
     for (const iframe of iframes) {
